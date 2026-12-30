@@ -8,6 +8,6 @@ h5py
 pillow
 scikit-image
 lxml
-tensorflow==1.14
+tensorflow==2.12.1
 keras==2.3.0
 opencv-python
